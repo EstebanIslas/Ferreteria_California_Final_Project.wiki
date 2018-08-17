@@ -1,0 +1,9 @@
+# Antecedentes de la empresa
+Ferretería ‘California’, ubicada en la colonia “El Paraíso” calle Octaviano Barredo sin número. Una empresa prestadora de servicios de compra y venta con el objetivo de ofrecer la distribución y comercialización de productos, materiales y herramientas de tipo ferretera en general ofreciendo los productos a clientes que tienen o no la experiencia en el área Ferretero-constructiva. 
+Empresa que tiene alrededor de 10 años en constante funcionamiento, cuya ubicación ha permanecido sin algún inconveniente; empresa que tiene como dueño y responsable la C. Marilú Luqueño Melo, comenzando antes como un pequeño local en compra y ventas de productos, herramientas y material en tono a el área Ferretero-Constructiva.
+Los principales documentos que se manejan en el negocio la mayoría se realizan a papel y lápiz tales como facturas de compra y venta. Todos los documentos o papeleo es administrado por el responsable del negocio y estos deben tener un perfecto orden, puesto que es más sencillo contar con un orden sea cronológico o por costos de la documentación generada
+
+## Misión.
+Somos una empresa dedicada a brindar a los clientes la mayor diversidad en torno a materiales de construcción y de ferretería en general.  Satisfaciendo de esta manera las necesidades de nuestros clientes; con asesoría, calidad y respaldo. Actuando con valores que preservan un equilibrio entre los intereses del cliente, proveedor y la comunidad en la que operamos. 
+## Visión.
+Ser la empresa más relevante, en un lapso de 5 años o más; en torno al sector ferretero-constructor de la zona asegurando la estabilidad de la empresa, buscando superar las expectativas de los clientes, asegurando que la empresa sea proyectada como competitiva y que esta sea de gran aporte para el crecimiento de esta.
