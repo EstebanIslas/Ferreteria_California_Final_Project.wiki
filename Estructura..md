@@ -1,4 +1,4 @@
-# Marco Juridico Administrativo
+# Estructura
 *	Jefe/Dueño
 1. Encargado de llevar el control de las actividades que se realizan en toda el área.
 2. Nivel de estudio mínimo de bachillerato.
